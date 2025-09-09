@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "slug": "tshirt-abqe4",
+    "title_ar": "تيشرت ABQE4",
+    "title_en": "ABQE4 T-Shirt",
+    "desc_ar": "تيشرت مريح وشكله فشيخ",
+    "desc_en": "Comfortable stylish T-shirt",
+    "price": 299
+  },
+  {
+    "id": 2,
+    "slug": "cap-abqe4",
+    "title_ar": "كاب ABQE4",
+    "title_en": "ABQE4 Cap",
+    "desc_ar": "كاب مناسب للشباب",
+    "desc_en": "Cool cap for daily wear",
+    "price": 120
+  },
+  {
+    "id": 3,
+    "slug": "hoodie-abqe4",
+    "title_ar": "هودي ABQE4",
+    "title_en": "ABQE4 Hoodie",
+    "desc_ar": "هودي دافي وشياكة",
+    "desc_en": "Warm stylish hoodie",
+    "price": 450
+  },
+  {
+    "id": 4,
+    "slug": "pants-abqe4",
+    "title_ar": "بنطلون ABQE4",
+    "title_en": "ABQE4 Pants",
+    "desc_ar": "قماش ممتاز ومريح",
+    "desc_en": "High quality pants",
+    "price": 349
+  },
+  {
+    "id": 5,
+    "slug": "shoes-abqe4",
+    "title_en": "ABQE4 Shoes",
+    "title_ar": "احذية ABQE4",
+    "desc_ar": "شوز رياضي عصري",
+    "desc_en": "Stylish sport shoes",
+    "price": 799
+  }
+]

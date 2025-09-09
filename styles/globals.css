@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* fonts (use Google Fonts in production) */
+:root { --rad: 10px; }
+
+html[dir='rtl'] { direction: rtl; }
+
+body { background-color: transparent; }
+
+.btn { @apply bg-primary text-white px-3 py-1 rounded-md shadow; }
+.card { @apply bg-white dark:bg-gray-800 rounded-lg shadow p-4; }
